@@ -1,3 +1,7 @@
+
+
+
+
 ##[WinCrypt Wiki](Home)
   * [[Settings]]
   * [[Decrypt Folder]]
@@ -11,7 +15,12 @@
     * [[Hash Converter]]
     * [[Password Generator]]
     * [[Password Manager]]
-    * [[RSA]]    
+      * [[export database]]
+      * [[import database]]
+    * [[RSA]]
+      * [[Decrypt RSA]]
+      * [[Encrypt RSA]]
+      * [[Create RSA key]]
     * [[System identification]]
     * [[Encrypt and decrypt text]]
   * [[Register file types]]
