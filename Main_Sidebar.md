@@ -1,17 +1,17 @@
 >[Home](https://github.com/WinCrypt/WinCrypt/wiki)  
 >Settings  
 >Register file types   
->Windows SmartScreen   
+>Windows SmartScreen
 ***
->Decrypt folder
->Decrypt file  
->Decrypt RSA
->Decrypt text  
+>Decrypt Folder   
+>Decrypt file   
+>Decrypt RSA   
+>Decrypt text   
 
->Encrypt folder   
->Encrypt file  
->Encrypt RSA 
->Encrypt text  
+>Encrypt Folder   
+>Encrypt file   
+>Encrypt RSA   
+>Encrypt text
 ***
 >Create RSA key  
 >Shred files   
