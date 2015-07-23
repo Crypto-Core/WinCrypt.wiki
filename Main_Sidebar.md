@@ -17,7 +17,7 @@
 >Shred files   
 >Send E-Mail   
 >Brute Force   
->Converter   
+>Hash Converter   
 >Password Generator   
 >Password Manager   
 >System identification     
