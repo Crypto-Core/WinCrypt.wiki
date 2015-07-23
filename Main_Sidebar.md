@@ -1,10 +1,18 @@
 >[Home](https://github.com/WinCrypt/WinCrypt/wiki)  
 >Settings  
 >Decrypt folder  
->Encrypt Folder   
+>Encrypt folder   
 >Tools
->>sub1  
->>sub2 
+>>Decrypt file 
+>>Encrypt file 
+>>Encrypt and decrypt text
+>>Shred files
+>>Send E-Mail
+>>Brute Force
+>>Converter
+>>Password Generator
+>>Password Manager
+>>system identification
  
 >Register file types   
 >Windows SmartScreen 
