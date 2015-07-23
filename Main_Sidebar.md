@@ -5,7 +5,7 @@
 >Tools
 >>Decrypt file  
 >>Encrypt file  
->>Encrypt and decrypt text  
+>>En-/decrypt text  
 >>Shred files   
 >>Send E-Mail   
 >>Brute Force   
@@ -13,7 +13,10 @@
 >>Password Generator   
 >>Password Manager   
 >>system identification   
->>>RSA
+>>>RSA   
+>>>>RSA Decrypt   
+>>>>RSA Encrypt   
+>>>>Create key   
  
 >Register file types   
 >Windows SmartScreen 
