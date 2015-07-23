@@ -2,7 +2,6 @@
 >Settings  
 >Decrypt folder  
 >Encrypt folder   
->Tools
 >>Decrypt file  
 >>Encrypt file  
 >>En-/decrypt text  
@@ -12,11 +11,10 @@
 >>Converter   
 >>Password Generator   
 >>Password Manager   
->>system identification   
->>>RSA   
->>>>RSA Decrypt   
->>>>RSA Encrypt   
->>>>Create key   
+>>system identification     
+>>>RSA Decrypt   
+>>>RSA Encrypt   
+>>>Create key   
  
 >Register file types   
 >Windows SmartScreen 
