@@ -7,7 +7,7 @@
 >Decrypt file   
 >Decrypt RSA   
 >Decrypt text   
-
+***
 >Encrypt Folder   
 >Encrypt file   
 >Encrypt RSA   
