@@ -1,4 +1,3 @@
-English
 >Home
 >>sub1
 
