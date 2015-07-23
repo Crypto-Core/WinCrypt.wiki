@@ -1,5 +1,5 @@
-*English:
-+Home
+English:
+>Home
 
 Deutsch:
-Hauptseite
+>Hauptseite
